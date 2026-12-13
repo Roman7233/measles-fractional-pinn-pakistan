@@ -1,0 +1,238 @@
+==============================================================================
+DATA: 168 months, total 145,106, mean 863.73, median 497, max 6,567 (May 2018), min 15 (Sep 2015)
+train 144 months (to Dec 2023), test 24 months; N=2.2e+08, MU_BIRTH=0.00233/month; TORCH available: True; QUICK_RUN=False
+==============================================================================
+[LS] M0 Base SEIR (fractional): SSE=261.749 (1243s) beta=1.494 sigma=6.988 gamma=1.272 alpha=0.9998 q=0.001 E0=4.189e-08 I0=2.593e-09
+[LS] M0 Base SEIR (integer): SSE=259.269 (1243s) beta=1.547 sigma=7.405 gamma=1.319 q=0.001 E0=1.308e-09 I0=2.69e-08
+[LS] M1 Extended SEIRV (fractional): SSE=82.418 (740s) beta=30.22 alpha=0.9728 q=0.003809 E0=6.398e-06 I0=0.0006125 s0=0.09823 eps=0.2252 phi=1.223 p=0.5009
+[LS] M1 Extended SEIRV (integer): SSE=111.945 (740s) beta=29.75 q=0.002869 E0=6.931e-06 I0=0.0006643 s0=0.1021 eps=0.221 phi=0.8236 p=0.5061
+[LS] M2 Extended+beta(t) (fractional): SSE=34.596 (1812s) beta=27.74 alpha=1 q=0.001416 E0=1.84e-09 I0=8.19e-06 s0=0.2279 eps=0.164 phi=0.7888 p=0.3693
+[LS] M2 Extended+beta(t) (integer): SSE=34.596 (1812s) beta=27.74 q=0.001416 E0=1.84e-09 I0=8.19e-06 s0=0.2279 eps=0.164 phi=0.7888 p=0.3693
+   [PINN-M1 (fra s0] ep     0 loss 5.723e-01 data 5.723e-01 phys 2.492e-23 alpha 0.973 beta 30.23 q 0.0038 s0 0.098
+   [PINN-M1 (fra s0] ep   500 loss 7.841e+00 data 5.727e-01 phys 3.437e-03 alpha 0.973 beta 30.26 q 0.0039 s0 0.098
+   [PINN-M1 (fra s0] ep  1000 loss 4.632e+00 data 5.723e-01 phys 3.340e-04 alpha 0.973 beta 30.23 q 0.0038 s0 0.098
+   [PINN-M1 (fra s0] ep  1500 loss 2.415e+00 data 5.722e-01 phys 1.324e-04 alpha 0.973 beta 30.22 q 0.0038 s0 0.098
+   [PINN-M1 (fra s0] ep  2000 loss 2.284e+00 data 5.722e-01 phys 1.018e-04 alpha 0.973 beta 30.22 q 0.0038 s0 0.098
+   [PINN-M1 (fra s0] ep  2500 loss 1.345e+00 data 5.722e-01 phys 7.151e-05 alpha 0.973 beta 30.22 q 0.0038 s0 0.098
+   [PINN-M1 (fra s0] ep  3000 loss 6.363e-01 data 5.721e-01 phys 8.617e-04 alpha 0.973 beta 30.22 q 0.0038 s0 0.098
+   [PINN-M1 (fra s0] ep  3500 loss 5.893e-01 data 5.721e-01 phys 1.276e-04 alpha 0.973 beta 30.22 q 0.0038 s0 0.098
+   [PINN-M1 (fra s0] ep  3999 loss 5.722e-01 data 5.721e-01 phys 1.065e-04 alpha 0.973 beta 30.22 q 0.0038 s0 0.098
+   [PINN-M1 (fra s1] ep     0 loss 5.723e-01 data 5.723e-01 phys 2.492e-23 alpha 0.973 beta 30.23 q 0.0038 s0 0.098
+   [PINN-M1 (fra s1] ep   500 loss 2.912e+01 data 5.729e-01 phys 2.461e-02 alpha 0.973 beta 30.26 q 0.0039 s0 0.098
+   [PINN-M1 (fra s1] ep  1000 loss 3.050e+01 data 5.721e-01 phys 4.441e-02 alpha 0.973 beta 30.25 q 0.0038 s0 0.098
+   [PINN-M1 (fra s1] ep  1500 loss 1.484e+01 data 5.722e-01 phys 3.537e-03 alpha 0.973 beta 30.23 q 0.0038 s0 0.098
+   [PINN-M1 (fra s1] ep  2000 loss 7.356e+00 data 5.721e-01 phys 1.285e-04 alpha 0.973 beta 30.22 q 0.0038 s0 0.098
+   [PINN-M1 (fra s1] ep  2500 loss 3.273e+00 data 5.721e-01 phys 1.038e-04 alpha 0.973 beta 30.22 q 0.0038 s0 0.098
+   [PINN-M1 (fra s1] ep  3000 loss 1.117e+00 data 5.721e-01 phys 9.209e-05 alpha 0.973 beta 30.22 q 0.0038 s0 0.098
+   [PINN-M1 (fra s1] ep  3500 loss 6.292e-01 data 5.720e-01 phys 9.862e-05 alpha 0.973 beta 30.22 q 0.0038 s0 0.098
+   [PINN-M1 (fra s1] ep  3999 loss 5.721e-01 data 5.720e-01 phys 1.134e-04 alpha 0.973 beta 30.22 q 0.0038 s0 0.098
+[PINN-M1 (fractional)] beta=30.22 alpha=0.9728 q=0.003812 E0=6.36e-06 I0=0.0006126 s0=0.09823 eps=0.2253 phi=1.222 p=0.5009
+    network fit R2(train)=0.721; ODE continuation R2(train)=0.721, R2(test)=-0.428
+[PINN-M1 (fractional) + shooting refinement] beta=30.22 alpha=0.9728 q=0.003812 E0=6.36e-06 I0=0.0006126 s0=0.09823 eps=0.2253 phi=1.222 p=0.5009 | R2 train 0.721, test -0.429
+   [PINN-M1 (int s0] ep     0 loss 7.774e-01 data 7.774e-01 phys 2.751e-23 alpha 1.000 beta 29.75 q 0.0029 s0 0.102
+   [PINN-M1 (int s0] ep   500 loss 1.644e+00 data 7.745e-01 phys 7.824e-02 alpha 1.000 beta 29.77 q 0.0030 s0 0.102
+   [PINN-M1 (int s0] ep  1000 loss 9.085e-01 data 7.747e-01 phys 1.049e-03 alpha 1.000 beta 29.76 q 0.0030 s0 0.102
+   [PINN-M1 (int s0] ep  1500 loss 9.556e-01 data 7.748e-01 phys 2.434e-04 alpha 1.000 beta 29.76 q 0.0030 s0 0.102
+   [PINN-M1 (int s0] ep  2000 loss 8.662e-01 data 7.749e-01 phys 3.087e-03 alpha 1.000 beta 29.75 q 0.0030 s0 0.102
+   [PINN-M1 (int s0] ep  2500 loss 9.512e-01 data 7.749e-01 phys 1.235e-04 alpha 1.000 beta 29.75 q 0.0030 s0 0.102
+   [PINN-M1 (int s0] ep  3000 loss 8.262e-01 data 7.749e-01 phys 1.190e-04 alpha 1.000 beta 29.75 q 0.0030 s0 0.102
+   [PINN-M1 (int s0] ep  3500 loss 7.757e-01 data 7.748e-01 phys 1.392e-04 alpha 1.000 beta 29.75 q 0.0030 s0 0.102
+   [PINN-M1 (int s0] ep  3999 loss 7.749e-01 data 7.748e-01 phys 1.601e-04 alpha 1.000 beta 29.75 q 0.0030 s0 0.102
+   [PINN-M1 (int s1] ep     0 loss 7.774e-01 data 7.774e-01 phys 2.751e-23 alpha 1.000 beta 29.75 q 0.0029 s0 0.102
+   [PINN-M1 (int s1] ep   500 loss 1.670e+00 data 7.746e-01 phys 1.114e-02 alpha 1.000 beta 29.77 q 0.0030 s0 0.102
+   [PINN-M1 (int s1] ep  1000 loss 1.226e+01 data 7.746e-01 phys 1.429e-03 alpha 1.000 beta 29.77 q 0.0030 s0 0.102
+   [PINN-M1 (int s1] ep  1500 loss 1.285e+00 data 7.747e-01 phys 6.755e-04 alpha 1.000 beta 29.76 q 0.0030 s0 0.102
+   [PINN-M1 (int s1] ep  2000 loss 9.081e-01 data 7.748e-01 phys 3.486e-04 alpha 1.000 beta 29.76 q 0.0030 s0 0.102
+   [PINN-M1 (int s1] ep  2500 loss 1.882e+00 data 7.749e-01 phys 2.206e-04 alpha 1.000 beta 29.75 q 0.0030 s0 0.102
+   [PINN-M1 (int s1] ep  3000 loss 8.194e-01 data 7.749e-01 phys 1.664e-04 alpha 1.000 beta 29.75 q 0.0030 s0 0.102
+   [PINN-M1 (int s1] ep  3500 loss 7.869e-01 data 7.749e-01 phys 1.383e-04 alpha 1.000 beta 29.75 q 0.0030 s0 0.102
+   [PINN-M1 (int s1] ep  3999 loss 7.751e-01 data 7.749e-01 phys 1.347e-04 alpha 1.000 beta 29.75 q 0.0030 s0 0.102
+[PINN-M1 (integer)] beta=29.75 q=0.002959 E0=6.895e-06 I0=0.0006645 s0=0.1021 eps=0.221 phi=0.823 p=0.5061
+    network fit R2(train)=0.622; ODE continuation R2(train)=0.622, R2(test)=-0.976
+[PINN-M1 (integer) + shooting refinement] beta=29.75 q=0.002959 E0=6.895e-06 I0=0.0006645 s0=0.1021 eps=0.221 phi=0.823 p=0.5061 | R2 train 0.622, test -0.984
+
+TABLE 2 - parameter estimates (rates per month)
+                                     model  beta  sigma  gamma  alpha        q        E0        I0      s0    eps    phi      p
+                 M0 Base SEIR (fractional) 1.494  6.988  1.272 0.9998    0.001 4.189e-08 2.593e-09     0.5      0      0      0
+                    M0 Base SEIR (integer) 1.547  7.405  1.319      1    0.001 1.308e-09  2.69e-08     0.5      0      0      0
+            M1 Extended SEIRV (fractional) 30.22      3   3.75 0.9728 0.003809 6.398e-06 0.0006125 0.09823 0.2252  1.223 0.5009
+               M1 Extended SEIRV (integer) 29.75      3   3.75      1 0.002869 6.931e-06 0.0006643  0.1021  0.221 0.8236 0.5061
+          M2 Extended+beta(t) (fractional) 27.74      3   3.75      1 0.001416  1.84e-09  8.19e-06  0.2279  0.164 0.7888 0.3693
+             M2 Extended+beta(t) (integer) 27.74      3   3.75      1 0.001416  1.84e-09  8.19e-06  0.2279  0.164 0.7888 0.3693
+                      PINN-M1 (fractional) 30.22      3   3.75 0.9728 0.003812  6.36e-06 0.0006126 0.09823 0.2253  1.222 0.5009
+PINN-M1 (fractional) + shooting refinement 30.22      3   3.75 0.9728 0.003812  6.36e-06 0.0006126 0.09823 0.2253  1.222 0.5009
+                         PINN-M1 (integer) 29.75      3   3.75      1 0.002959 6.895e-06 0.0006645  0.1021  0.221  0.823 0.5061
+   PINN-M1 (integer) + shooting refinement 29.75      3   3.75      1 0.002959 6.895e-06 0.0006645  0.1021  0.221  0.823 0.5061
+
+TABLE 3 - training fit and 24-month out-of-sample performance
+                                     model  RMSE_train  MAE_train  R2_train  R2log_train  RMSE_test  MAE_test  R2_test  R2log_test
+                 M0 Base SEIR (fractional)       937.2      630.3    0.1137       -6.557       2080      1875   -4.339      -230.7
+                    M0 Base SEIR (integer)       932.8      626.4    0.1221        -6.79       2080      1875   -4.339      -231.7
+            M1 Extended SEIRV (fractional)       525.9      312.3    0.7209        0.125       1077     971.7  -0.4303      -4.207
+               M1 Extended SEIRV (integer)       612.9      403.6     0.621        -1.87       1257      1043  -0.9482      -14.28
+          M2 Extended+beta(t) (fractional)       340.1      223.2    0.8833       0.5064       2031      1835    -4.09      -182.8
+             M2 Extended+beta(t) (integer)       340.1      223.2    0.8833       0.5064       2031      1835    -4.09      -182.8
+                      PINN-M1 (fractional)       525.7      312.2    0.7211       0.1264       1076       971  -0.4282      -4.206
+PINN-M1 (fractional) + shooting refinement       525.9      312.4    0.7209       0.1246       1076     971.2  -0.4288       -4.21
+                         PINN-M1 (integer)       611.9      403.2    0.6222       -1.818       1265      1041  -0.9756      -13.94
+   PINN-M1 (integer) + shooting refinement       611.8      402.7    0.6223       -1.823       1268      1043  -0.9839      -14.03
+                   Baseline: training mean       995.5      608.4         0      -0.3363       1484      1180   -1.718      -3.231
+              Baseline: last-12-month mean       995.5      608.4         0      -0.3363      991.5     774.4  -0.2131    -0.07552
+      Baseline: seasonal naive (last year)       995.5      608.4         0      -0.3363      756.2     549.7   0.2945      0.4402
+
+==============================================================================
+IDENTIFIABILITY
+
+   Identifiability (M1 fractional): singular values of the normalised sensitivity matrix
+     sigma_1 = 4.0518e+02   ratio = 1.000e+00
+     sigma_2 = 1.7027e+02   ratio = 4.202e-01
+     sigma_3 = 2.8617e+01   ratio = 7.063e-02
+     sigma_4 = 1.2023e+01   ratio = 2.967e-02
+     sigma_5 = 7.2061e+00   ratio = 1.779e-02
+     sigma_6 = 6.3030e+00   ratio = 1.556e-02
+     sigma_7 = 2.9604e+00   ratio = 7.307e-03
+     sigma_8 = 1.6344e+00   ratio = 4.034e-03
+     sigma_9 = 2.0101e-03   ratio = 4.961e-06  <-- weak direction
+     condition number = 2.016e+05
+parameter  estimate  sensitivity_norm  unique_info_fraction  loading_on_weakest_direction  practically_identifiable
+     beta     30.22             240.9               0.02361                    -2.178e-06                     False
+    alpha    0.9728             320.7                0.2966                     6.888e-06                      True
+        q  0.003809             18.88                0.2087                     1.644e-05                      True
+       E0 6.398e-06           0.05476               0.03671                        0.9999                     False
+       I0 0.0006125              5.38               0.03658                      -0.01016                     False
+       s0   0.09823             134.9               0.04786                    -1.352e-05                     False
+      eps    0.2252             8.924                0.7588                    -1.683e-05                      True
+      phi     1.223             6.416                 0.645                    -4.358e-05                      True
+        p    0.5009             121.1                0.0366                      7.02e-06                     False
+
+   Identifiability (M1 fractional with sigma, gamma also free): singular values of the normalised sensitivity matrix
+     sigma_1 = 4.5527e+02   ratio = 1.000e+00
+     sigma_2 = 1.9197e+02   ratio = 4.217e-01
+     sigma_3 = 2.9982e+01   ratio = 6.586e-02
+     sigma_4 = 1.3254e+01   ratio = 2.911e-02
+     sigma_5 = 8.0346e+00   ratio = 1.765e-02
+     sigma_6 = 6.3899e+00   ratio = 1.404e-02
+     sigma_7 = 2.9987e+00   ratio = 6.587e-03
+     sigma_8 = 2.4699e+00   ratio = 5.425e-03
+     sigma_9 = 2.1319e-01   ratio = 4.683e-04  <-- weak direction
+     sigma_10 = 1.6097e-01   ratio = 3.536e-04  <-- weak direction
+     sigma_11 = 9.6268e-04   ratio = 2.115e-06  <-- weak direction
+     condition number = 4.729e+05
+parameter  estimate  sensitivity_norm  unique_info_fraction  loading_on_weakest_direction  practically_identifiable
+     beta     30.22             240.9              0.001509                     0.0003625                     False
+    sigma         3             21.81               0.00661                     -0.005845                     False
+    gamma      3.75               225              0.001247                     0.0004797                     False
+    alpha    0.9728             320.7               0.05783                     3.553e-05                      True
+        q  0.003809             18.88               0.01438                     -0.003083                     False
+       E0 6.398e-06           0.05476               0.01758                             1                     False
+       I0 0.0006125              5.38               0.03344                     -0.003365                     False
+       s0   0.09823             134.9              0.005371                    -0.0006764                     False
+      eps    0.2252             8.924               0.03141                      0.002839                     False
+      phi     1.223             6.416                0.1084                      0.001177                      True
+        p    0.5009             121.1               0.00299                     -0.002324                     False
+
+   Identifiability (M0 base fractional): singular values of the normalised sensitivity matrix
+     sigma_1 = 7.0381e+02   ratio = 1.000e+00
+     sigma_2 = 5.3739e+01   ratio = 7.635e-02
+     sigma_3 = 9.2787e+00   ratio = 1.318e-02
+     sigma_4 = 5.3051e+00   ratio = 7.538e-03
+     sigma_5 = 2.6027e-01   ratio = 3.698e-04  <-- weak direction
+     sigma_6 = 2.1844e-02   ratio = 3.104e-05  <-- weak direction
+     sigma_7 = 3.6556e-06   ratio = 5.194e-09  <-- weak direction
+     condition number = 1.925e+08
+parameter  estimate  sensitivity_norm  unique_info_fraction  loading_on_weakest_direction  practically_identifiable
+     beta     1.494             515.2              0.000636                     4.835e-06                     False
+    sigma     6.988             17.39               0.00151                     5.872e-05                     False
+    gamma     1.272             452.1             0.0004838                     7.248e-06                     False
+    alpha    0.9998               167                0.0432                    -2.005e-07                     False
+        q     0.001             15.41              0.007708                     1.298e-05                     False
+       E0 4.189e-08             6.348             9.089e-06                       0.06336                     False
+       I0 2.593e-09            0.4032             9.084e-06                        -0.998                     False
+
+   Profile over alpha (M1; continuation from the global optimum, other parameters re-fitted):
+     alpha=0.30  SSE=254.1971
+     alpha=0.35  SSE=253.6522
+     alpha=0.40  SSE=252.8904
+     alpha=0.45  SSE=252.2291
+     alpha=0.50  SSE=213.4629
+     alpha=0.55  SSE=305.9958
+     alpha=0.60  SSE=181.3043
+     alpha=0.65  SSE=162.0206
+     alpha=0.70  SSE=134.1515
+     alpha=0.75  SSE=133.3852
+     alpha=0.80  SSE=102.1306
+     alpha=0.85  SSE=88.3325
+     alpha=0.90  SSE=84.2122
+     alpha=0.95  SSE=83.0014
+     alpha=1.00  SSE=103.8055
+
+==============================================================================
+UNCERTAINTY (moving-block residual bootstrap)
+[UQ] M1 fractional, B=100
+   [M1] bootstrap 20/100 (117s)
+   [M1] bootstrap 40/100 (243s)
+   [M1] bootstrap 60/100 (373s)
+   [M1] bootstrap 80/100 (500s)
+   [M1] bootstrap 100/100 (621s)
+parameter  estimate  CI95_low  CI95_high   boot_sd
+     beta     30.22      25.9      34.34      2.23
+    alpha    0.9728    0.9404     0.9836   0.01155
+        q  0.003809  0.002954   0.005863 0.0006091
+       E0 6.398e-06 1.165e-06   0.001178 0.0003239
+       I0 0.0006125 7.208e-05   0.001308 0.0003268
+       s0   0.09823   0.07972     0.1209   0.01033
+      eps    0.2252     0.152     0.2811   0.03258
+      phi     1.223    0.6865      1.744    0.2504
+        p    0.5009    0.2919     0.5617   0.06098
+[UQ] PINN-M1 (fractional), B=20
+   [PINN] bootstrap 1/20 (64s)
+   [PINN] bootstrap 2/20 (129s)
+   [PINN] bootstrap 3/20 (197s)
+   [PINN] bootstrap 4/20 (267s)
+   [PINN] bootstrap 5/20 (331s)
+   [PINN] bootstrap 6/20 (399s)
+   [PINN] bootstrap 7/20 (466s)
+   [PINN] bootstrap 8/20 (534s)
+   [PINN] bootstrap 9/20 (602s)
+   [PINN] bootstrap 10/20 (686s)
+   [PINN] bootstrap 11/20 (752s)
+   [PINN] bootstrap 12/20 (819s)
+   [PINN] bootstrap 13/20 (887s)
+   [PINN] bootstrap 14/20 (950s)
+   [PINN] bootstrap 15/20 (1012s)
+   [PINN] bootstrap 16/20 (1077s)
+   [PINN] bootstrap 17/20 (1142s)
+   [PINN] bootstrap 18/20 (1207s)
+   [PINN] bootstrap 19/20 (1271s)
+   [PINN] bootstrap 20/20 (1334s)
+parameter  estimate  CI95_low  CI95_high   boot_sd
+     beta     30.22     30.22      30.25  0.007477
+    alpha    0.9728    0.9719     0.9729 0.0002632
+        q  0.003812   0.00379   0.004333 0.0001554
+       E0  6.36e-06 6.353e-06  6.372e-06  5.71e-09
+       I0 0.0006126 0.0006126  0.0006144 5.621e-07
+       s0   0.09823   0.09823    0.09824 2.282e-06
+      eps    0.2253    0.2241     0.2255 0.0003866
+      phi     1.222      1.22      1.226  0.001716
+        p    0.5009    0.4996     0.5009 0.0003777
+   M1 Extended SEIRV (fractional): coverage of the 95% prediction interval on test months = 0.83
+
+==============================================================================
+ROLLING-ORIGIN EVALUATION (origins [96, 108, 120, 132, 144], horizon 12)
+   rolling origin 96 done
+   rolling origin 108 done
+   rolling origin 120 done
+   rolling origin 132 done
+   rolling origin 144 done
+                                      RMSE   MAE  RMSE_relative_to_seasonal_naive
+model                                                                            
+Baseline: seasonal naive (last year) 625.5 520.6                                1
+Baseline: last-12-month mean         664.9 550.4                            1.063
+M1 Extended SEIRV (integer)          765.9   662                            1.225
+Baseline: training mean              774.3 649.6                            1.238
+M1 Extended SEIRV (fractional)       799.5 644.3                            1.278
+M0 Base SEIR (integer)                1126  1008                              1.8
+M0 Base SEIR (fractional)             1127  1009                            1.801
+
+==============================================================================
+Finished in 162.9 min. Outputs: C:\Users\rullah\Downloads\results_measles_v3
